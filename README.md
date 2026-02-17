@@ -381,9 +381,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Saqib Rana**
+**Muhammad Saqib**
 - Email: saqi_rana@hotmail.com
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@saqirana](https://github.com/saqirana)
 
 ## 🙏 Acknowledgments
 
@@ -397,8 +397,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 If you have any questions or need help, please:
 
 1. Check the [documentation](#-api-documentation)
-2. Search [existing issues](https://github.com/yourusername/ChatbotAI/issues)
-3. Create a [new issue](https://github.com/yourusername/ChatbotAI/issues/new)
+2. Search [existing issues](https://github.com/saqirana/ChatbotAI/issues)
+3. Create a [new issue](https://github.com/saqirana/ChatbotAI/issues/new)
 4. Email: saqi_rana@hotmail.com
 
 ---
